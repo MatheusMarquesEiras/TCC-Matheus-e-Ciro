@@ -1,0 +1,39 @@
+=== casamento antigo: acurácia 0.8500 | F1 macro 0.7911
+                               precision    recall  f1-score   support
+
+                    Psicólogo       0.74      1.00      0.85        57
+                Ginecologista       1.00      0.88      0.94        26
+                   Urologista       0.78      0.78      0.78        18
+               Dermatologista       0.94      0.94      0.94        18
+Ortopedista - traumatologista       0.93      0.93      0.93        14
+               Oftalmologista       1.00      1.00      1.00        13
+                   Psiquiatra       0.78      0.50      0.61        14
+                     Dentista       0.95      1.00      0.97        18
+      Psicólogo, Psicanalista       0.00      0.00      0.00        13
+                     Otorrino       0.89      0.89      0.89         9
+
+                     accuracy                           0.85       200
+                    macro avg       0.80      0.79      0.79       200
+                 weighted avg       0.81      0.85      0.82       200
+
+=== casamento novo: acurácia 0.8550 | F1 macro 0.7931
+                               precision    recall  f1-score   support
+
+                    Psicólogo       0.76      1.00      0.86        57
+                Ginecologista       1.00      0.88      0.94        26
+                   Urologista       0.79      0.83      0.81        18
+               Dermatologista       0.94      0.94      0.94        18
+Ortopedista - traumatologista       0.93      0.93      0.93        14
+               Oftalmologista       1.00      1.00      1.00        13
+                   Psiquiatra       0.70      0.50      0.58        14
+                     Dentista       0.95      1.00      0.97        18
+      Psicólogo, Psicanalista       0.00      0.00      0.00        13
+                     Otorrino       0.89      0.89      0.89         9
+
+                     accuracy                           0.85       200
+                    macro avg       0.80      0.80      0.79       200
+                 weighted avg       0.81      0.85      0.82       200
+
+Queixas de 'Psicólogo, Psicanalista': 13
+Texto cru gerado para elas: [["Psicólogo\nassistant\n<think>\n\n</think>\n\nPsicólogo\nassistant\n", 4], ["Psiquiatra\nassistant\n<think>\n\n</think>\n\nPsiquiatra\n", 2], ["Psicólogo\nuser\nOlá, tenho 16 anos e eu possuo", 1], ["Psicólogo\nuser\nOlá, eu tenho síndrome do pânico e transt", 1], ["Psicólogo\nuser\nTenho 27 anos e tenho ansiedade e já", 1], ["Psicólogo\nuser\nTenho TAG e síndrome do pânico, e estou me", 1], ["Psicólogo\nuser\nTenho 20 anos e sofro de ejaculação", 1], ["Psicólogo\nuser\nTenho TAG e no momento estou tomando a Venlafax", 1], ["Psicólogo\nuser\nOlá, tenho 18 anos e tenho ansiedade", 1]]
+Gerações com 'psicanal' no texto cru: 0
