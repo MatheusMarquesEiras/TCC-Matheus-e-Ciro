@@ -1,0 +1,18 @@
+Modelo: Qwen3.5-0.8B (Qwen/Qwen3.5-0.8B)
+Setup: zeroshot (teste completo)
+
+                               precision    recall  f1-score   support
+
+                    Psicólogo       0.00      0.00      0.00        82
+                Ginecologista       0.60      0.12      0.19        26
+                   Urologista       0.67      0.10      0.17        21
+               Dermatologista       0.16      0.90      0.27        10
+Ortopedista - traumatologista       0.00      0.00      0.00        14
+               Oftalmologista       0.00      0.00      0.00        12
+                   Psiquiatra       0.10      0.50      0.17        14
+                     Dentista       0.19      0.60      0.29        10
+                     Otorrino       0.17      0.09      0.12        11
+
+                    micro avg       0.17      0.14      0.15       200
+                    macro avg       0.21      0.26      0.13       200
+                 weighted avg       0.18      0.14      0.09       200

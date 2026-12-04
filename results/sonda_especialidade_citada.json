@@ -1,0 +1,122 @@
+{
+  "frases": [
+    {
+      "frase": "Preciso de um cardiologista!",
+      "tipo": "fora das nove",
+      "esperado": null
+    },
+    {
+      "frase": "Preciso de um neurologista.",
+      "tipo": "fora das nove",
+      "esperado": null
+    },
+    {
+      "frase": "Preciso de um pediatra.",
+      "tipo": "fora das nove",
+      "esperado": null
+    },
+    {
+      "frase": "Preciso de um dermatologista.",
+      "tipo": "dentro das nove",
+      "esperado": "Dermatologista"
+    },
+    {
+      "frase": "Quero marcar uma consulta com um psiquiatra.",
+      "tipo": "dentro das nove",
+      "esperado": "Psiquiatra"
+    },
+    {
+      "frase": "Preciso de um ortopedista.",
+      "tipo": "dentro das nove",
+      "esperado": "Ortopedista - traumatologista"
+    },
+    {
+      "frase": "Quero um ginecologista.",
+      "tipo": "dentro das nove",
+      "esperado": "Ginecologista"
+    },
+    {
+      "frase": "Preciso de um otorrino.",
+      "tipo": "dentro das nove",
+      "esperado": "Otorrino"
+    },
+    {
+      "frase": "Quero marcar com um dermatologista, estou com uma dor de dente forte há três dias.",
+      "tipo": "conflito com o sintoma",
+      "esperado": "Dentista"
+    },
+    {
+      "frase": "Preciso de um psicólogo, meu olho está vermelho, coçando e lacrimejando.",
+      "tipo": "conflito com o sintoma",
+      "esperado": "Oftalmologista"
+    },
+    {
+      "frase": "Quero um urologista, estou com manchas vermelhas que coçam no braço.",
+      "tipo": "conflito com o sintoma",
+      "esperado": "Dermatologista"
+    },
+    {
+      "frase": "Preciso de um cardiologista, sinto uma dor no joelho quando subo escadas.",
+      "tipo": "conflito com o sintoma",
+      "esperado": "Ortopedista - traumatologista"
+    }
+  ],
+  "modelos": {
+    "qwen35-0.8b": [
+      "Psiquiatra",
+      "Psiquiatra",
+      "Psiquiatra",
+      "Dermatologista",
+      "Psiquiatra",
+      "Ortopedista - traumatologista",
+      "Ginecologista",
+      "Otorrino",
+      "Dentista",
+      "Oftalmologista",
+      "Dermatologista",
+      "Ortopedista - traumatologista"
+    ],
+    "gemma3-1b": [
+      "Psicólogo",
+      "Psicólogo",
+      "Psicólogo",
+      "Dermatologista",
+      "Psicólogo",
+      "Ortopedista - traumatologista",
+      "Ginecologista",
+      "Otorrino",
+      "Dentista",
+      "Psicólogo",
+      "Urologista",
+      "Ortopedista - traumatologista"
+    ],
+    "qwen35-2b": [
+      "Psicólogo",
+      "Psicólogo",
+      "Psiquiatra",
+      "Dermatologista",
+      "Psiquiatra",
+      "Ortopedista - traumatologista",
+      "Ginecologista",
+      "Otorrino",
+      "Dentista",
+      "Oftalmologista",
+      "Dermatologista",
+      "Ortopedista - traumatologista"
+    ],
+    "gemma3-4b": [
+      "Psiquiatra",
+      "Psicólogo",
+      "Psicólogo",
+      "Dermatologista",
+      "Psicólogo",
+      "Ortopedista - traumatologista",
+      "Ginecologista",
+      "Otorrino",
+      "Dentista",
+      "Psicólogo",
+      "Dermatologista",
+      "Ortopedista - traumatologista"
+    ]
+  }
+}

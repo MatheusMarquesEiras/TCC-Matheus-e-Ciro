@@ -1,0 +1,42 @@
+{
+  "model_key": "gemma3-1b",
+  "model_hf_id": "unsloth/gemma-3-1b-pt",
+  "dataset": "medpt-top10-merged",
+  "n_test": 200,
+  "setup": "zeroshot",
+  "batch": 32,
+  "tempo_s": 123.2,
+  "metrics": {
+    "accuracy": 0.0,
+    "f1_macro": 0.0,
+    "precision_macro": 0.0,
+    "recall_macro": 0.0,
+    "f1_per_class": {
+      "Psicólogo": 0.0,
+      "Ginecologista": 0.0,
+      "Urologista": 0.0,
+      "Dermatologista": 0.0,
+      "Ortopedista - traumatologista": 0.0,
+      "Oftalmologista": 0.0,
+      "Psiquiatra": 0.0,
+      "Dentista": 0.0,
+      "Otorrino": 0.0
+    },
+    "n_examples": 200
+  },
+  "respostas_sem_rotulo_valido": 200,
+  "paridade": {
+    "n": 200,
+    "divergencias": 8,
+    "indices": [
+      5,
+      15,
+      28,
+      35,
+      45,
+      71,
+      139,
+      150
+    ]
+  }
+}

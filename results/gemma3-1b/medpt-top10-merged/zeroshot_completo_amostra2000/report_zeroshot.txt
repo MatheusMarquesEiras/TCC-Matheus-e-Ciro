@@ -1,0 +1,18 @@
+Modelo: Gemma 3 1B (base) (unsloth/gemma-3-1b-pt)
+Setup: zeroshot (teste completo)
+
+                               precision    recall  f1-score   support
+
+                    Psicólogo       0.00      0.00      0.00     736.0
+                Ginecologista       0.00      0.00      0.00     293.0
+                   Urologista       0.00      0.00      0.00     178.0
+               Dermatologista       0.00      0.00      0.00     166.0
+Ortopedista - traumatologista       0.00      0.00      0.00     163.0
+               Oftalmologista       0.00      0.00      0.00     133.0
+                   Psiquiatra       0.00      0.00      0.00     123.0
+                     Dentista       0.00      0.00      0.00     123.0
+                     Otorrino       0.00      0.00      0.00      85.0
+
+                    micro avg       0.00      0.00      0.00    2000.0
+                    macro avg       0.00      0.00      0.00    2000.0
+                 weighted avg       0.00      0.00      0.00    2000.0
